@@ -52,7 +52,7 @@ namespace ProyectoPOS_1CA_B
         private void btnProductos_Click(object sender, EventArgs e)
         {
             //cuando de clic, abrira el formulario de productos
-            FrmProductos frm = new FrmProductos();
+            FrmProducto frm = new FrmProducto();
             frm.Show();
         }
 

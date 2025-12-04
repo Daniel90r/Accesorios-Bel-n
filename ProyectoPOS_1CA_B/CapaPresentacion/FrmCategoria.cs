@@ -17,7 +17,7 @@ namespace ProyectoPOS_1CA_B.CapaPresentacion
         CategoriaBLL bll = new CategoriaBLL();
 
         int categoriaID = 0;  // Guarda el ID seleccionado
-        string Modo = "Nuevo"; // Nuevo o Editar
+        private readonly string Modo = "Nuevo"; // Nuevo o Editar
 
 
         public FrmCategoria()

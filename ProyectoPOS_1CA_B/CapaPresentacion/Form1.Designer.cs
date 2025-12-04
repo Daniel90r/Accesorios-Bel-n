@@ -49,9 +49,6 @@
             this.salirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.cambiarClaveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.panelIzquierdo = new System.Windows.Forms.Panel();
-            this.panelCentral = new System.Windows.Forms.Panel();
-            this.lblUsuario = new System.Windows.Forms.Label();
-            this.logoPOS = new System.Windows.Forms.PictureBox();
             this.btnReporte = new System.Windows.Forms.Button();
             this.btnUsuarios = new System.Windows.Forms.Button();
             this.btnSalir = new System.Windows.Forms.Button();
@@ -60,6 +57,9 @@
             this.btnClientes = new System.Windows.Forms.Button();
             this.btnProductos = new System.Windows.Forms.Button();
             this.btnVentaRapida = new System.Windows.Forms.Button();
+            this.panelCentral = new System.Windows.Forms.Panel();
+            this.logoPOS = new System.Windows.Forms.PictureBox();
+            this.lblUsuario = new System.Windows.Forms.Label();
             this.menuSuperior.SuspendLayout();
             this.panelIzquierdo.SuspendLayout();
             this.panelCentral.SuspendLayout();
@@ -69,7 +69,6 @@
             // menuSuperior
             // 
             this.menuSuperior.BackColor = System.Drawing.Color.LightGray;
-            this.menuSuperior.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuSuperior.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuSuperior.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.gestiónToolStripMenuItem,
@@ -79,7 +78,7 @@
             this.cambiarClaveToolStripMenuItem});
             this.menuSuperior.Location = new System.Drawing.Point(0, 0);
             this.menuSuperior.Name = "menuSuperior";
-            this.menuSuperior.Size = new System.Drawing.Size(784, 36);
+            this.menuSuperior.Size = new System.Drawing.Size(784, 24);
             this.menuSuperior.TabIndex = 0;
             this.menuSuperior.Text = "menuStrip1";
             // 
@@ -90,7 +89,7 @@
             this.productosToolStripMenuItem,
             this.categoríasToolStripMenuItem});
             this.gestiónToolStripMenuItem.Name = "gestiónToolStripMenuItem";
-            this.gestiónToolStripMenuItem.Size = new System.Drawing.Size(88, 32);
+            this.gestiónToolStripMenuItem.Size = new System.Drawing.Size(59, 20);
             this.gestiónToolStripMenuItem.Text = "Gestión";
             // 
             // clientesToolStripMenuItem
@@ -99,19 +98,19 @@
             this.agregarClienteToolStripMenuItem,
             this.verClientesToolStripMenuItem});
             this.clientesToolStripMenuItem.Name = "clientesToolStripMenuItem";
-            this.clientesToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
+            this.clientesToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.clientesToolStripMenuItem.Text = "Clientes";
             // 
             // agregarClienteToolStripMenuItem
             // 
             this.agregarClienteToolStripMenuItem.Name = "agregarClienteToolStripMenuItem";
-            this.agregarClienteToolStripMenuItem.Size = new System.Drawing.Size(236, 34);
+            this.agregarClienteToolStripMenuItem.Size = new System.Drawing.Size(156, 22);
             this.agregarClienteToolStripMenuItem.Text = "Agregar Cliente";
             // 
             // verClientesToolStripMenuItem
             // 
             this.verClientesToolStripMenuItem.Name = "verClientesToolStripMenuItem";
-            this.verClientesToolStripMenuItem.Size = new System.Drawing.Size(236, 34);
+            this.verClientesToolStripMenuItem.Size = new System.Drawing.Size(156, 22);
             this.verClientesToolStripMenuItem.Text = "Ver Clientes";
             // 
             // productosToolStripMenuItem
@@ -120,19 +119,19 @@
             this.agregarProductoToolStripMenuItem,
             this.verProductosToolStripMenuItem});
             this.productosToolStripMenuItem.Name = "productosToolStripMenuItem";
-            this.productosToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
+            this.productosToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.productosToolStripMenuItem.Text = "Productos";
             // 
             // agregarProductoToolStripMenuItem
             // 
             this.agregarProductoToolStripMenuItem.Name = "agregarProductoToolStripMenuItem";
-            this.agregarProductoToolStripMenuItem.Size = new System.Drawing.Size(256, 34);
+            this.agregarProductoToolStripMenuItem.Size = new System.Drawing.Size(168, 22);
             this.agregarProductoToolStripMenuItem.Text = "Agregar Producto";
             // 
             // verProductosToolStripMenuItem
             // 
             this.verProductosToolStripMenuItem.Name = "verProductosToolStripMenuItem";
-            this.verProductosToolStripMenuItem.Size = new System.Drawing.Size(256, 34);
+            this.verProductosToolStripMenuItem.Size = new System.Drawing.Size(168, 22);
             this.verProductosToolStripMenuItem.Text = "Ver Productos";
             // 
             // categoríasToolStripMenuItem
@@ -141,19 +140,19 @@
             this.agregarCategoríaToolStripMenuItem,
             this.verCategoríasToolStripMenuItem});
             this.categoríasToolStripMenuItem.Name = "categoríasToolStripMenuItem";
-            this.categoríasToolStripMenuItem.Size = new System.Drawing.Size(198, 34);
+            this.categoríasToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.categoríasToolStripMenuItem.Text = "Categorías";
             // 
             // agregarCategoríaToolStripMenuItem
             // 
             this.agregarCategoríaToolStripMenuItem.Name = "agregarCategoríaToolStripMenuItem";
-            this.agregarCategoríaToolStripMenuItem.Size = new System.Drawing.Size(259, 34);
+            this.agregarCategoríaToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
             this.agregarCategoríaToolStripMenuItem.Text = "Agregar Categoría";
             // 
             // verCategoríasToolStripMenuItem
             // 
             this.verCategoríasToolStripMenuItem.Name = "verCategoríasToolStripMenuItem";
-            this.verCategoríasToolStripMenuItem.Size = new System.Drawing.Size(259, 34);
+            this.verCategoríasToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
             this.verCategoríasToolStripMenuItem.Text = "Ver Categorías";
             // 
             // ventasToolStripMenuItem
@@ -162,19 +161,19 @@
             this.registrarVentaToolStripMenuItem,
             this.historialDeVentasToolStripMenuItem});
             this.ventasToolStripMenuItem.Name = "ventasToolStripMenuItem";
-            this.ventasToolStripMenuItem.Size = new System.Drawing.Size(80, 32);
+            this.ventasToolStripMenuItem.Size = new System.Drawing.Size(53, 20);
             this.ventasToolStripMenuItem.Text = "Ventas";
             // 
             // registrarVentaToolStripMenuItem
             // 
             this.registrarVentaToolStripMenuItem.Name = "registrarVentaToolStripMenuItem";
-            this.registrarVentaToolStripMenuItem.Size = new System.Drawing.Size(261, 34);
+            this.registrarVentaToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
             this.registrarVentaToolStripMenuItem.Text = "Registrar Venta";
             // 
             // historialDeVentasToolStripMenuItem
             // 
             this.historialDeVentasToolStripMenuItem.Name = "historialDeVentasToolStripMenuItem";
-            this.historialDeVentasToolStripMenuItem.Size = new System.Drawing.Size(261, 34);
+            this.historialDeVentasToolStripMenuItem.Size = new System.Drawing.Size(171, 22);
             this.historialDeVentasToolStripMenuItem.Text = "Historial de Ventas";
             // 
             // reportesToolStripMenuItem
@@ -184,37 +183,37 @@
             this.másVendidoToolStripMenuItem,
             this.cierreDeCajaToolStripMenuItem});
             this.reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            this.reportesToolStripMenuItem.Size = new System.Drawing.Size(98, 32);
+            this.reportesToolStripMenuItem.Size = new System.Drawing.Size(65, 20);
             this.reportesToolStripMenuItem.Text = "Reportes";
             // 
             // reporteDiarioToolStripMenuItem
             // 
             this.reporteDiarioToolStripMenuItem.Name = "reporteDiarioToolStripMenuItem";
-            this.reporteDiarioToolStripMenuItem.Size = new System.Drawing.Size(228, 34);
+            this.reporteDiarioToolStripMenuItem.Size = new System.Drawing.Size(149, 22);
             this.reporteDiarioToolStripMenuItem.Text = "Reporte Diario";
             // 
             // másVendidoToolStripMenuItem
             // 
             this.másVendidoToolStripMenuItem.Name = "másVendidoToolStripMenuItem";
-            this.másVendidoToolStripMenuItem.Size = new System.Drawing.Size(228, 34);
+            this.másVendidoToolStripMenuItem.Size = new System.Drawing.Size(149, 22);
             this.másVendidoToolStripMenuItem.Text = "Más Vendido";
             // 
             // cierreDeCajaToolStripMenuItem
             // 
             this.cierreDeCajaToolStripMenuItem.Name = "cierreDeCajaToolStripMenuItem";
-            this.cierreDeCajaToolStripMenuItem.Size = new System.Drawing.Size(228, 34);
+            this.cierreDeCajaToolStripMenuItem.Size = new System.Drawing.Size(149, 22);
             this.cierreDeCajaToolStripMenuItem.Text = "Cierre de caja";
             // 
             // salirToolStripMenuItem
             // 
             this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
-            this.salirToolStripMenuItem.Size = new System.Drawing.Size(61, 32);
+            this.salirToolStripMenuItem.Size = new System.Drawing.Size(41, 20);
             this.salirToolStripMenuItem.Text = "Salir";
             // 
             // cambiarClaveToolStripMenuItem
             // 
             this.cambiarClaveToolStripMenuItem.Name = "cambiarClaveToolStripMenuItem";
-            this.cambiarClaveToolStripMenuItem.Size = new System.Drawing.Size(141, 32);
+            this.cambiarClaveToolStripMenuItem.Size = new System.Drawing.Size(96, 20);
             this.cambiarClaveToolStripMenuItem.Text = "Cambiar Clave";
             this.cambiarClaveToolStripMenuItem.Click += new System.EventHandler(this.cambiarClaveToolStripMenuItem_Click);
             // 
@@ -230,42 +229,10 @@
             this.panelIzquierdo.Controls.Add(this.btnProductos);
             this.panelIzquierdo.Controls.Add(this.btnVentaRapida);
             this.panelIzquierdo.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panelIzquierdo.Location = new System.Drawing.Point(0, 36);
+            this.panelIzquierdo.Location = new System.Drawing.Point(0, 24);
             this.panelIzquierdo.Name = "panelIzquierdo";
-            this.panelIzquierdo.Size = new System.Drawing.Size(200, 525);
+            this.panelIzquierdo.Size = new System.Drawing.Size(200, 537);
             this.panelIzquierdo.TabIndex = 1;
-            // 
-            // panelCentral
-            // 
-            this.panelCentral.BackColor = System.Drawing.Color.Black;
-            this.panelCentral.Controls.Add(this.logoPOS);
-            this.panelCentral.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelCentral.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.panelCentral.Location = new System.Drawing.Point(200, 36);
-            this.panelCentral.Name = "panelCentral";
-            this.panelCentral.Size = new System.Drawing.Size(584, 525);
-            this.panelCentral.TabIndex = 2;
-            // 
-            // lblUsuario
-            // 
-            this.lblUsuario.AutoSize = true;
-            this.lblUsuario.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUsuario.Location = new System.Drawing.Point(598, 5);
-            this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(598, 28);
-            this.lblUsuario.TabIndex = 3;
-            this.lblUsuario.Text = "$\"Usuario: {SesionActual.NombreUsuario} - Rol: {SesionActual.Rol}\";";
-            // 
-            // logoPOS
-            // 
-            this.logoPOS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.logoPOS.Image = global::ProyectoPOS_1CA_B.Properties.Resources.Gemini_Generated_Image_idud5didud5didud;
-            this.logoPOS.Location = new System.Drawing.Point(43, 41);
-            this.logoPOS.Name = "logoPOS";
-            this.logoPOS.Size = new System.Drawing.Size(507, 464);
-            this.logoPOS.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.logoPOS.TabIndex = 0;
-            this.logoPOS.TabStop = false;
             // 
             // btnReporte
             // 
@@ -401,9 +368,41 @@
             this.btnVentaRapida.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnVentaRapida.UseVisualStyleBackColor = false;
             // 
+            // panelCentral
+            // 
+            this.panelCentral.BackColor = System.Drawing.Color.Black;
+            this.panelCentral.Controls.Add(this.logoPOS);
+            this.panelCentral.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelCentral.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.panelCentral.Location = new System.Drawing.Point(200, 24);
+            this.panelCentral.Name = "panelCentral";
+            this.panelCentral.Size = new System.Drawing.Size(584, 537);
+            this.panelCentral.TabIndex = 2;
+            // 
+            // logoPOS
+            // 
+            this.logoPOS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.logoPOS.Image = global::ProyectoPOS_1CA_B.Properties.Resources.Gemini_Generated_Image_idud5didud5didud;
+            this.logoPOS.Location = new System.Drawing.Point(43, 41);
+            this.logoPOS.Name = "logoPOS";
+            this.logoPOS.Size = new System.Drawing.Size(507, 464);
+            this.logoPOS.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.logoPOS.TabIndex = 0;
+            this.logoPOS.TabStop = false;
+            // 
+            // lblUsuario
+            // 
+            this.lblUsuario.AutoSize = true;
+            this.lblUsuario.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUsuario.Location = new System.Drawing.Point(598, 5);
+            this.lblUsuario.Name = "lblUsuario";
+            this.lblUsuario.Size = new System.Drawing.Size(416, 19);
+            this.lblUsuario.TabIndex = 3;
+            this.lblUsuario.Text = "$\"Usuario: {SesionActual.NombreUsuario} - Rol: {SesionActual.Rol}\";";
+            // 
             // FrmMenuPrincipal
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 32F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(784, 561);
