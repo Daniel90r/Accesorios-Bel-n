@@ -116,5 +116,15 @@ namespace ProyectoPOS_1CA_B.CapaPresentacion
         {
             Close();
         }
+
+        private void btnNuevo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dgvClientes_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

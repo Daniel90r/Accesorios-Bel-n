@@ -74,6 +74,7 @@
             this.dgvClientes.Size = new System.Drawing.Size(714, 184);
             this.dgvClientes.TabIndex = 1;
             this.dgvClientes.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvClientes_CellClick);
+            this.dgvClientes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvClientes_CellContentClick);
             // 
             // label2
             // 
@@ -200,6 +201,7 @@
             this.btnNuevo.TabIndex = 14;
             this.btnNuevo.Text = "LIMPIAR";
             this.btnNuevo.UseVisualStyleBackColor = true;
+            this.btnNuevo.Click += new System.EventHandler(this.btnNuevo_Click);
             // 
             // btnGuardar
             // 
