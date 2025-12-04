@@ -46,7 +46,7 @@ namespace ProyectoPOS_1CA_B
 
         private void btnClientes_Click(object sender, EventArgs e)
         {
-            FrmClientes frm = new FrmClientes();
+            FrmCliente2 frm = new FrmCliente2();
             frm.ShowDialog();
         }
         private void btnProductos_Click(object sender, EventArgs e)

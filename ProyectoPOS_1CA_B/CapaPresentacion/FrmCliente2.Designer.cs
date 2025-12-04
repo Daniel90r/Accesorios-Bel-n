@@ -82,9 +82,9 @@
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.Location = new System.Drawing.Point(160, 68);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(183, 20);
+            this.label2.Size = new System.Drawing.Size(188, 20);
             this.label2.TabIndex = 2;
-            this.label2.Text = "NOMBRE/TELÉFONO";
+            this.label2.Text = "NOMBRE/TELÉFONO:";
             // 
             // txtBuscar
             // 

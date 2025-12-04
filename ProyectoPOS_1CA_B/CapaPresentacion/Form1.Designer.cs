@@ -220,7 +220,7 @@
             // 
             // panelIzquierdo
             // 
-            this.panelIzquierdo.BackColor = System.Drawing.Color.SaddleBrown;
+            this.panelIzquierdo.BackColor = System.Drawing.Color.Black;
             this.panelIzquierdo.Controls.Add(this.btnReporte);
             this.panelIzquierdo.Controls.Add(this.btnUsuarios);
             this.panelIzquierdo.Controls.Add(this.btnSalir);
@@ -237,8 +237,10 @@
             // 
             // panelCentral
             // 
+            this.panelCentral.BackColor = System.Drawing.Color.Black;
             this.panelCentral.Controls.Add(this.logoPOS);
             this.panelCentral.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelCentral.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
             this.panelCentral.Location = new System.Drawing.Point(200, 36);
             this.panelCentral.Name = "panelCentral";
             this.panelCentral.Size = new System.Drawing.Size(584, 525);
@@ -256,19 +258,21 @@
             // 
             // logoPOS
             // 
-            this.logoPOS.Image = global::ProyectoPOS_1CA_B.Properties.Resources.Gemini_Generated_Image_u3u1r0u3u1r0u3u1;
-            this.logoPOS.Location = new System.Drawing.Point(43, 36);
+            this.logoPOS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.logoPOS.Image = global::ProyectoPOS_1CA_B.Properties.Resources.Gemini_Generated_Image_idud5didud5didud;
+            this.logoPOS.Location = new System.Drawing.Point(43, 41);
             this.logoPOS.Name = "logoPOS";
-            this.logoPOS.Size = new System.Drawing.Size(507, 469);
-            this.logoPOS.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logoPOS.Size = new System.Drawing.Size(507, 464);
+            this.logoPOS.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.logoPOS.TabIndex = 0;
             this.logoPOS.TabStop = false;
             // 
             // btnReporte
             // 
-            this.btnReporte.BackColor = System.Drawing.Color.Bisque;
+            this.btnReporte.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnReporte.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnReporte.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnReporte.ForeColor = System.Drawing.Color.Wheat;
             this.btnReporte.Image = global::ProyectoPOS_1CA_B.Properties.Resources.twitter_alt_circle_12107562;
             this.btnReporte.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnReporte.Location = new System.Drawing.Point(12, 441);
@@ -282,9 +286,10 @@
             // 
             // btnUsuarios
             // 
-            this.btnUsuarios.BackColor = System.Drawing.Color.Bisque;
+            this.btnUsuarios.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnUsuarios.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnUsuarios.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUsuarios.ForeColor = System.Drawing.Color.Wheat;
             this.btnUsuarios.Image = global::ProyectoPOS_1CA_B.Properties.Resources.user_3917711;
             this.btnUsuarios.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnUsuarios.Location = new System.Drawing.Point(12, 380);
@@ -299,9 +304,10 @@
             // 
             // btnSalir
             // 
-            this.btnSalir.BackColor = System.Drawing.Color.Bisque;
+            this.btnSalir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnSalir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSalir.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSalir.ForeColor = System.Drawing.Color.Wheat;
             this.btnSalir.Image = global::ProyectoPOS_1CA_B.Properties.Resources.twitter_alt_circle_12107562;
             this.btnSalir.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnSalir.Location = new System.Drawing.Point(12, 319);
@@ -314,9 +320,10 @@
             // 
             // btnCorteCaja
             // 
-            this.btnCorteCaja.BackColor = System.Drawing.Color.Bisque;
+            this.btnCorteCaja.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnCorteCaja.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCorteCaja.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCorteCaja.ForeColor = System.Drawing.Color.Wheat;
             this.btnCorteCaja.Image = global::ProyectoPOS_1CA_B.Properties.Resources.file_invoice_dollar_7928219__1_;
             this.btnCorteCaja.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnCorteCaja.Location = new System.Drawing.Point(12, 258);
@@ -329,9 +336,10 @@
             // 
             // btnInventario
             // 
-            this.btnInventario.BackColor = System.Drawing.Color.Bisque;
+            this.btnInventario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnInventario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnInventario.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnInventario.ForeColor = System.Drawing.Color.Wheat;
             this.btnInventario.Image = global::ProyectoPOS_1CA_B.Properties.Resources.data_backup_19006204;
             this.btnInventario.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnInventario.Location = new System.Drawing.Point(12, 197);
@@ -344,9 +352,10 @@
             // 
             // btnClientes
             // 
-            this.btnClientes.BackColor = System.Drawing.Color.Bisque;
+            this.btnClientes.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnClientes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClientes.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClientes.ForeColor = System.Drawing.Color.Wheat;
             this.btnClientes.Image = global::ProyectoPOS_1CA_B.Properties.Resources.user_3917711;
             this.btnClientes.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnClientes.Location = new System.Drawing.Point(12, 136);
@@ -361,9 +370,10 @@
             // 
             // btnProductos
             // 
-            this.btnProductos.BackColor = System.Drawing.Color.Bisque;
+            this.btnProductos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnProductos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnProductos.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnProductos.ForeColor = System.Drawing.Color.Wheat;
             this.btnProductos.Image = global::ProyectoPOS_1CA_B.Properties.Resources.store_alt_7653280;
             this.btnProductos.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnProductos.Location = new System.Drawing.Point(12, 75);
@@ -377,9 +387,10 @@
             // 
             // btnVentaRapida
             // 
-            this.btnVentaRapida.BackColor = System.Drawing.Color.Bisque;
+            this.btnVentaRapida.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
             this.btnVentaRapida.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnVentaRapida.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVentaRapida.ForeColor = System.Drawing.Color.Wheat;
             this.btnVentaRapida.Image = global::ProyectoPOS_1CA_B.Properties.Resources.terms_check_17818045;
             this.btnVentaRapida.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnVentaRapida.Location = new System.Drawing.Point(12, 14);

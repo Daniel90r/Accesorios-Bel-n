@@ -9,7 +9,7 @@ namespace ProyectoPOS_1CA_B.CapaDatos
     internal class Conexion
     {
         public static string Cadena = @"Data Source = JIJIJA\SQLEXPRESS;
-                                      Initial Catalog = POS_Cafeteria;
+                                      Initial Catalog = POS_ACCESORIOSBELEN;
                                       Integrated Security = True;";
 
 
